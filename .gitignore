@@ -1,0 +1,18 @@
+# Credenciais
+*-secret.ps1
+*.cred
+*.credential
+*.clixml
+
+# Logs
+*.log
+Logs/
+
+# Configurações privadas
+private/
+secrets/
+config.local.ps1
+
+
+# Estado local
+*.flag
